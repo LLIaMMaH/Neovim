@@ -31,7 +31,7 @@
 Эти сборки предоставляют готовую настройку с популярными плагинами и красивым интерфейсом.
 
 ## Лицензия
-Creative Commons Attribution-NonCommercial 4.0 International ([CC BY-NC 4.0](CC_BY-NC 4.0.txt))
+Creative Commons Attribution-NonCommercial 4.0 International [CC BY-NC 4.0](CC_BY-NC 4.0.txt)
 
 **Эта лицензия позволяет:**  
 - ✅ Свободно делиться - копировать и распространять материал на любом носителе и в любом формате  
